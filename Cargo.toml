@@ -6,7 +6,7 @@ publish = false
 description = "ChaCha20-Poly1305, Argon2id and BLAKE2b, with no dependencies"
 
 [package.metadata.black]
-version = "0.6.0"
+version = "0.7.0"
 
 [dependencies]
 
