@@ -16,6 +16,7 @@ thread_local! {
 struct Refusing;
 
 // SAFETY: every request goes to the system's allocator unchanged, or gives null, which `GlobalAlloc` allows.
+#[expect(unsafe_code, reason = "a global allocator is an unsafe trait: this test needs one to refuse a request, and it only hands on to the system's")]
 unsafe impl GlobalAlloc for Refusing {
 	unsafe fn alloc(&self, layout: Layout) -> *mut u8 {
 		match GRANTED.get() {
