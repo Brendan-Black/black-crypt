@@ -2,6 +2,7 @@
 name = "black-crypt"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
 publish = false
 description = "ChaCha20-Poly1305, Argon2id and BLAKE2b, with no dependencies"
 

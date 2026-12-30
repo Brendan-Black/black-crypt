@@ -82,3 +82,7 @@ Two sets are run by hand, and skip `openssl` where there is none that can do it 
 
 - `cargo test --lib openssl -- --ignored --nocapture` compares random inputs with `openssl`;
 - `cargo test --release --test speed -- --ignored --nocapture` prints the table above.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
